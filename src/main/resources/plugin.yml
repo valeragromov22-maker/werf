@@ -1,0 +1,14 @@
+name: LoomHammer
+version: 1.3
+main: ru.loomhammer.LoomHammer
+api-version: "1.20"
+softdepend: [WorldGuard]
+permissions:
+  loomhammer.admin:
+    description: Команда /lh
+    default: op
+commands:
+  loomhammer:
+    description: Управление списками LoomHammer
+    aliases: [lh]
+    usage: /lh style <shotgun|minigun|normal> | reload | list | ride add/remove <ник> | break add/remove <ник>
